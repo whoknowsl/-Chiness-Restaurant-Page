@@ -1,0 +1,351 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&family=Cinzel:wght@400;700&display=swap');
+
+@font-face {
+  font-family: 'MyFont';
+  src: url('./Lato-Black.ttf') format('truetype');
+  font-style: normal;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --fontPrimary: 'Cinzel', serif;
+  --fontSecondary: 'Noto Serif SC', serif;
+  --fontBody: 'MyFont', sans-serif;
+
+  --firstColor: #6e150e;
+  --blackredColor: #1a0605;
+  --goldenColor: #efd35a;
+  --goldenLight: #f7e89a;
+  --greyColor: #dfdfe4;
+  --whitColor: #e8fcf8;
+  --blackColor: #0d2f2a;
+  --redDeep: #8b0000;
+}
+
+body {
+  font-family: var(--fontBody);
+  background-color: var(--firstColor);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ── HEADER ── */
+header {
+  display: flex;
+  padding: 16px 40px;
+  background-color: var(--blackredColor);
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid var(--goldenColor);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.logo {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--goldenColor);
+}
+
+.header-btn {
+  background-color: transparent;
+  border: none;
+  color: var(--goldenColor);
+  font-family: var(--fontPrimary);
+  font-size: 30px;
+  padding: 8px 20px;
+  cursor: pointer;
+  letter-spacing: 0.1rem;
+  transition: color 0.3s, border-bottom 0.3s;
+  border-bottom: 2px solid transparent;
+}
+
+.header-btn:hover {
+  color: var(--goldenLight);
+  border-bottom: 2px solid var(--goldenColor);
+}
+
+/* ── CONTENT ── */
+#content {
+  padding: 20px;
+}
+
+/* ── HOME ── */
+.container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 60px;
+  min-height: calc(100vh - 100px);
+  padding: 60px 80px;
+}
+
+.content-img {
+  width: 48%;
+  height: 580px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 3px solid var(--goldenColor);
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.6);
+  flex-shrink: 0;
+}
+
+.welcomePara {
+  width: 52%;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+.tag-line {
+  font-family: var(--fontSecondary);
+  color: var(--goldenColor);
+  font-size: 13px;
+  letter-spacing: 0.4rem;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+h1 {
+  font-family: var(--fontPrimary);
+  color: var(--goldenColor);
+  font-size: 52px;
+  line-height: 1.2;
+  letter-spacing: 0.15rem;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.divider {
+  width: 80px;
+  height: 3px;
+  background: var(--goldenColor);
+  border-radius: 2px;
+}
+
+p {
+  font-family: var(--fontSecondary);
+  font-size: 16px;
+  color: var(--greyColor);
+  font-weight: 400;
+  letter-spacing: 0.05rem;
+  line-height: 1.9;
+  opacity: 0.9;
+}
+
+.contentBtn {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.btnContent {
+  background-color: var(--goldenColor);
+  border: 2px solid var(--goldenColor);
+  color: var(--blackredColor);
+  border-radius: 6px;
+  font-family: var(--fontPrimary);
+  font-size: 15px;
+  font-weight: 700;
+  padding: 14px 36px;
+  cursor: pointer;
+  letter-spacing: 0.1rem;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.btnContent:hover {
+  background-color: transparent;
+  color: var(--goldenColor);
+}
+
+.btnContent.outline {
+  background-color: transparent;
+  color: var(--goldenColor);
+}
+
+.btnContent.outline:hover {
+  background-color: var(--goldenColor);
+  color: var(--blackredColor);
+}
+
+/* ── MENU ── */
+.menu-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 60px 80px;
+  gap: 40px;
+}
+
+.menu-container h1 {
+  font-family: var(--fontPrimary);
+  color: var(--goldenColor);
+  font-size: 50px;
+  letter-spacing: 0.3rem;
+  text-align: center;
+}
+
+.menu-container p {
+  font-family: var(--fontSecondary);
+  color: var(--greyColor);
+  font-size: 16px;
+  line-height: 1.9;
+  text-align: center;
+  max-width: 700px;
+  opacity: 0.9;
+}
+
+.cards-wrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+}
+
+.card-menu {
+  background-color: var(--blackredColor);
+  border: 2px solid var(--goldenColor);
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  width: 280px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s;
+}
+
+.card-menu:hover {
+  transform: translateY(-8px);
+}
+
+.card-menu img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid var(--goldenColor);
+}
+
+.card-menu h3 {
+  font-family: var(--fontPrimary);
+  color: var(--goldenColor);
+  font-size: 18px;
+  text-align: center;
+  letter-spacing: 0.1rem;
+}
+
+.card-menu button {
+  background-color: var(--goldenColor);
+  border: none;
+  color: var(--blackredColor);
+  font-family: var(--fontPrimary);
+  font-size: 14px;
+  font-weight: 700;
+  padding: 10px 28px;
+  border-radius: 6px;
+  cursor: pointer;
+  letter-spacing: 0.1rem;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.card-menu button:hover {
+  background-color: transparent;
+  color: var(--goldenColor);
+  border: 1px solid var(--goldenColor);
+}
+
+/* ── ABOUT ── */
+.about-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 80px;
+  gap: 40px;
+  width: 100%;
+}
+
+.about-container h1 {
+  font-family: var(--fontPrimary);
+  color: var(--goldenColor);
+  font-size: 50px;
+  letter-spacing: 0.3rem;
+  text-align: center;
+}
+
+.about-text {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 800px;
+  text-align: center;
+}
+
+.about-values {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.value-card {
+  background-color: var(--blackredColor);
+  border: 2px solid var(--goldenColor);
+  border-radius: 16px;
+  padding: 30px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  width: 280px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s;
+  text-align: center;
+}
+
+.value-card:hover {
+  transform: translateY(-8px);
+}
+
+.value-icon {
+  font-size: 48px;
+}
+
+.value-card h3 {
+  font-family: var(--fontPrimary);
+  color: var(--goldenColor);
+  font-size: 20px;
+  letter-spacing: 0.1rem;
+}
+
+.value-card p {
+  font-family: var(--fontSecondary);
+  color: var(--greyColor);
+  font-size: 14px;
+  line-height: 1.8;
+  opacity: 0.9;
+}
